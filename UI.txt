@@ -1,3 +1,2 @@
 login
 payment
-UI2
